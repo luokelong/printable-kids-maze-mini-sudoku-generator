@@ -1,0 +1,8 @@
+{
+  "name": "Printable Kids Maze & Mini-Sudoku Generator",
+  "description": "Create 100% vector printable kids' mazes and 4×4 or 6×6 mini-Sudokus with Page 2 answer keys in US Letter or A4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
