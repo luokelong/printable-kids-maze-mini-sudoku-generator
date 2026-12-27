@@ -1,3 +1,5 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
 # Printable Kids Maze & Mini-Sudoku Generator
 
 Create crisp, pencil-ready kids' mazes and beginner Sudoku worksheets in seconds—right from your browser. **Printable Kids Maze & Mini-Sudoku Generator** builds fresh, uniquely solvable logic puzzles across three difficulty levels, arranges 1, 2, or 4 puzzles per sheet, optionally adds a matching Page 2 Answer Key, and exports as a 100% vector PDF built for sharp home or classroom printing in US Letter or A4.
